@@ -2,7 +2,7 @@
 <Project>
 
     <PropertyGroup>
-        <TargetFramework>net8.0</TargetFramework>
+        <TargetFramework>net10.0</TargetFramework>
         <SolutionDirectory>$(MSBuildThisFileDirectory)</SolutionDirectory>
     </PropertyGroup>
 
@@ -14,9 +14,12 @@
     </PropertyGroup>
 
     <PropertyGroup>
-        <Authors>MonoGame Extended and contributors</Authors>
-        <PackageProjectUrl>https://github.com/MonoGame-Extended/MonoGame-Extended</PackageProjectUrl>
-        <RepositoryUrl>https://github.com/MonoGame-Extended/MonoGame-Extended</RepositoryUrl>
+        <!-- Publish every package under the "Lifefreedom." prefix while keeping the
+             assembly names and namespaces unchanged so it stays a drop-in replacement. -->
+        <PackageId>Lifefreedom.$(MSBuildProjectName)</PackageId>
+        <Authors>Lifefreedom</Authors>
+        <PackageProjectUrl>https://github.com/LIFEfreedom/Monogame-Extended</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/LIFEfreedom/Monogame-Extended</RepositoryUrl>
         <RepositoryType>git</RepositoryType>
         <RepositoryBranch>develop</RepositoryBranch>
         <NeutralLanguage>en</NeutralLanguage>
